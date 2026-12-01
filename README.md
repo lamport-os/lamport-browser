@@ -1,10 +1,12 @@
+<img src="docs/social-preview.png" alt="LAMPORT BROWSER" width="100%">
+
 # Lamport Browser
 
-The LAMPORT OS web browser: Chromium with the LAMPORT name, icon and dark theme, and the Phantom wallet extension added automatically.
+The web browser for [LAMPORT OS](https://github.com/LamportOS/lamport-os): Debian Chromium, renamed and themed, with the Phantom wallet extension added from the Chrome Web Store. The terminal wallet is [Lamport Wallet](https://github.com/LamportOS/lamport-wallet).
 
 ## How it works
 
-Lamport Browser is **not** a recompiled Chromium. It uses the Chromium package your Linux distribution maintains (so it keeps getting security updates) and customises it with:
+Lamport Browser is **not** a recompiled Chromium fork. It uses the Chromium package your Linux distribution maintains (so it keeps getting security updates) and customises it with:
 
 | Change | How | File |
 |---|---|---|
