@@ -2,6 +2,10 @@
 
 The LAMPORT OS web browser: Chromium with the LAMPORT name, icon and dark theme, and the Phantom wallet extension added automatically.
 
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/f21779be-1595-418b-a943-3e65315e12eb" />
+
+
+
 ## How it works
 
 Lamport Browser is **not** a recompiled Chromium. It uses the Chromium package your Linux distribution maintains (so it keeps getting security updates) and customises it with:
